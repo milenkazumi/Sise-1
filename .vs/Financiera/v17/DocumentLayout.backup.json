@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DB104AD-4B4D-486D-92A5-21246C7E339E}|Financiera.BusinessLogic\\Financiera.BusinessLogic.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.businesslogic\\prestamobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DB104AD-4B4D-486D-92A5-21246C7E339E}|Financiera.BusinessLogic\\Financiera.BusinessLogic.csproj|solutionrelative:financiera.businesslogic\\prestamobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D501EDC4-CDED-408F-88EB-FBC6B5DD9372}|Financiera.Data\\Financiera.Data.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.data\\tipoclienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D501EDC4-CDED-408F-88EB-FBC6B5DD9372}|Financiera.Data\\Financiera.Data.csproj|solutionrelative:financiera.data\\tipoclienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D501EDC4-CDED-408F-88EB-FBC6B5DD9372}|Financiera.Data\\Financiera.Data.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.data\\clienterespositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D501EDC4-CDED-408F-88EB-FBC6B5DD9372}|Financiera.Data\\Financiera.Data.csproj|solutionrelative:financiera.data\\clienterespositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D501EDC4-CDED-408F-88EB-FBC6B5DD9372}|Financiera.Data\\Financiera.Data.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.data\\prestamorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D501EDC4-CDED-408F-88EB-FBC6B5DD9372}|Financiera.Data\\Financiera.Data.csproj|solutionrelative:financiera.data\\prestamorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8F79FF-CF71-4495-92FB-6E7BBD0FAC0E}|Financiera.WebApp\\Financiera.WebApp.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.webapp\\controllers\\prestamocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF8F79FF-CF71-4495-92FB-6E7BBD0FAC0E}|Financiera.WebApp\\Financiera.WebApp.csproj|solutionrelative:financiera.webapp\\controllers\\prestamocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12100EDA-90EE-467C-851E-42599EBDF4E7}|Financiera.Model\\Financiera.Model.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.model\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12100EDA-90EE-467C-851E-42599EBDF4E7}|Financiera.Model\\Financiera.Model.csproj|solutionrelative:financiera.model\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF8F79FF-CF71-4495-92FB-6E7BBD0FAC0E}|Financiera.WebApp\\Financiera.WebApp.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.webapp\\views\\prestamo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF8F79FF-CF71-4495-92FB-6E7BBD0FAC0E}|Financiera.WebApp\\Financiera.WebApp.csproj|solutionrelative:financiera.webapp\\views\\prestamo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DB104AD-4B4D-486D-92A5-21246C7E339E}|Financiera.BusinessLogic\\Financiera.BusinessLogic.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.businesslogic\\clientebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DB104AD-4B4D-486D-92A5-21246C7E339E}|Financiera.BusinessLogic\\Financiera.BusinessLogic.csproj|solutionrelative:financiera.businesslogic\\clientebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12100EDA-90EE-467C-851E-42599EBDF4E7}|Financiera.Model\\Financiera.Model.csproj|d:\\personal\\cursos\\sise\\dse\\ago\\ncapas\\financiera\\financiera.model\\cuotaprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12100EDA-90EE-467C-851E-42599EBDF4E7}|Financiera.Model\\Financiera.Model.csproj|solutionrelative:financiera.model\\cuotaprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TipoClienteRepositorio.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Data\\TipoClienteRepositorio.cs",
+              "RelativeDocumentMoniker": "Financiera.Data\\TipoClienteRepositorio.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Data\\TipoClienteRepositorio.cs",
+              "RelativeToolTip": "Financiera.Data\\TipoClienteRepositorio.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAqwCcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:03:05.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteRespositorio.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Data\\ClienteRespositorio.cs",
+              "RelativeDocumentMoniker": "Financiera.Data\\ClienteRespositorio.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Data\\ClienteRespositorio.cs",
+              "RelativeToolTip": "Financiera.Data\\ClienteRespositorio.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T15:19:05.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PrestamoController.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.WebApp\\Controllers\\PrestamoController.cs",
+              "RelativeDocumentMoniker": "Financiera.WebApp\\Controllers\\PrestamoController.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.WebApp\\Controllers\\PrestamoController.cs",
+              "RelativeToolTip": "Financiera.WebApp\\Controllers\\PrestamoController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwCkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T20:53:22.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrestamoBL.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.BusinessLogic\\PrestamoBL.cs",
+              "RelativeDocumentMoniker": "Financiera.BusinessLogic\\PrestamoBL.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.BusinessLogic\\PrestamoBL.cs",
+              "RelativeToolTip": "Financiera.BusinessLogic\\PrestamoBL.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAqwEQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:12:02.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PrestamoRepositorio.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Data\\PrestamoRepositorio.cs",
+              "RelativeDocumentMoniker": "Financiera.Data\\PrestamoRepositorio.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Data\\PrestamoRepositorio.cs",
+              "RelativeToolTip": "Financiera.Data\\PrestamoRepositorio.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:01:31.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Prestamo.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Model\\Prestamo.cs",
+              "RelativeDocumentMoniker": "Financiera.Model\\Prestamo.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Model\\Prestamo.cs",
+              "RelativeToolTip": "Financiera.Model\\Prestamo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:52:22.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClienteBL.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.BusinessLogic\\ClienteBL.cs",
+              "RelativeDocumentMoniker": "Financiera.BusinessLogic\\ClienteBL.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.BusinessLogic\\ClienteBL.cs",
+              "RelativeToolTip": "Financiera.BusinessLogic\\ClienteBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:49:55.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.WebApp\\Views\\Prestamo\\Create.cshtml",
+              "RelativeDocumentMoniker": "Financiera.WebApp\\Views\\Prestamo\\Create.cshtml",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.WebApp\\Views\\Prestamo\\Create.cshtml",
+              "RelativeToolTip": "Financiera.WebApp\\Views\\Prestamo\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T21:26:37.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CuotaPrestamo.cs",
+              "DocumentMoniker": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Model\\CuotaPrestamo.cs",
+              "RelativeDocumentMoniker": "Financiera.Model\\CuotaPrestamo.cs",
+              "ToolTip": "D:\\Personal\\Cursos\\SISE\\DSE\\AGO\\NCapas\\Financiera\\Financiera.Model\\CuotaPrestamo.cs",
+              "RelativeToolTip": "Financiera.Model\\CuotaPrestamo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T17:17:20.467Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
